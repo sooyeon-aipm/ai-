@@ -1,11 +1,13 @@
-<div align="center">
+# Relationship Coach AI | 연애 상담 AI
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+사용자의 관계 상황과 대화 맥락을 바탕으로 연애 고민 상담과 상대방과의 대화 연습을 지원하는 개인 학습 프로젝트입니다.
 
-  <h1>Built with AI Studio</h2>
+## 기획 범위
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- 관계 상황과 성향을 입력하는 개인화 상담 흐름
+- 고민에 대한 상담 및 대화 시뮬레이션
+- 사용자 맥락에 맞는 AI 응답 방식 탐색
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## 저장소 상태
 
-</div>
+현재 공개 저장소는 AI Studio에서 생성한 초기 문서만 포함합니다. 실행 가능한 소스나 데모는 이 저장소에 포함되어 있지 않습니다.
